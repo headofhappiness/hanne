@@ -82,9 +82,11 @@ section { padding: 96px 0; }
 
 .topp {
   background:
-    radial-gradient(ellipse at 18% 88%, rgba(176,106,94,0.38), transparent 58%),
-    linear-gradient(168deg, #14201a 0%, #22321f 48%, #3b4f33 100%);
-  color: var(--ljus);
+    radial-gradient(ellipse at 12% 95%, rgba(176,106,94,0.34), transparent 58%),
+    radial-gradient(ellipse at 88% 8%, rgba(196,163,106,0.3), transparent 60%),
+    radial-gradient(ellipse at 60% 60%, rgba(168,187,163,0.3), transparent 65%),
+    linear-gradient(166deg, #f7f3e9 0%, #efeadd 52%, #e4e3d2 100%);
+  color: var(--text);
   padding: 110px 0 96px;
   position: relative;
   overflow: hidden;
@@ -95,21 +97,21 @@ section { padding: 96px 0; }
   position: absolute;
   width: 680px;
   height: 680px;
-  right: -200px;
-  top: -220px;
-  background: radial-gradient(circle, rgba(196,163,106,0.22), transparent 68%);
+  right: -220px;
+  top: -240px;
+  background: radial-gradient(circle, rgba(196,163,106,0.2), transparent 68%);
   pointer-events: none;
 }
 
-.topp h1 { color: #f4f3e8; position: relative; }
+.topp h1 { color: var(--kol); position: relative; }
 
-.topp .overrubrik { color: var(--massing); }
+.topp .overrubrik { color: var(--rose); }
 
 .ingress {
   font-family: var(--serif);
   font-size: clamp(1.3rem, 2.4vw, 1.75rem);
   line-height: 1.5;
-  color: #dfe3d4;
+  color: var(--mossa);
   max-width: 34ch;
   position: relative;
 }
@@ -135,21 +137,24 @@ section { padding: 96px 0; }
 
 .knapp:hover { transform: translateY(-2px); }
 
-.knapp-fylld { background: var(--massing); color: var(--kol); }
-.knapp-fylld:hover { background: #d2b57f; }
+.knapp-fylld { background: var(--rose); color: var(--vit); }
+.knapp-fylld:hover { background: var(--rose-ljus); }
 
 .knapp-linje {
-  border: 1px solid rgba(241,240,230,0.45);
-  color: var(--ljus);
+  border: 1px solid rgba(58,81,64,0.4);
+  color: var(--mossa);
 }
-.knapp-linje:hover { background: rgba(241,240,230,0.12); }
+.knapp-linje:hover { background: rgba(58,81,64,0.08); }
+
+.avslut .knapp-fylld { background: var(--massing); color: var(--kol); }
+.avslut .knapp-fylld:hover { background: #d2b57f; }
 
 .knapp-mork { background: var(--rose); color: var(--vit); }
 .knapp-mork:hover { background: var(--rose-ljus); }
 
 /* ---------- Film ---------- */
 
-.film { background: var(--kol); padding: 0 0 96px; }
+.film { background: var(--ljus); padding: 0 0 96px; }
 
 .film .omslutning { position: relative; }
 
@@ -219,7 +224,7 @@ section { padding: 96px 0; }
 }
 
 .filmtext {
-  color: #9fae9b;
+  color: var(--text-mjuk);
   text-align: center;
   max-width: 56ch;
   margin: 28px auto 0;
@@ -336,12 +341,12 @@ section { padding: 96px 0; }
 
 .inte {
   background:
-    radial-gradient(ellipse at 85% 15%, rgba(176,106,94,0.2), transparent 55%),
-    var(--skog-djup);
-  color: #cdd6c6;
+    radial-gradient(ellipse at 88% 12%, rgba(196,163,106,0.18), transparent 58%),
+    linear-gradient(160deg, #46604a, #374c3c);
+  color: #e6ead9;
 }
 
-.inte h2 { color: #f4f3e8; }
+.inte h2 { color: #fbfbf2; }
 
 .inte-lista {
   list-style: none;
@@ -389,23 +394,23 @@ section { padding: 96px 0; }
 
 .avslut {
   background:
-    radial-gradient(ellipse at 50% 100%, rgba(176,106,94,0.42), transparent 62%),
-    linear-gradient(170deg, #3b4f33, #14201a);
+    radial-gradient(ellipse at 50% 108%, rgba(201,139,124,0.55), transparent 60%),
+    linear-gradient(170deg, #516b4b, #35492f);
   color: var(--ljus);
   text-align: center;
 }
 
-.avslut h2 { color: #f4f3e8; }
+.avslut h2 { color: #fbfbf2; }
 
-.avslut p { color: #dfe3d4; max-width: 46ch; margin-left: auto; margin-right: auto; }
+.avslut p { color: #e8ecdc; max-width: 46ch; margin-left: auto; margin-right: auto; }
 
 .avslut .knappar { justify-content: center; }
 
 /* ---------- Foten ---------- */
 
 .foten {
-  background: var(--kol);
-  color: #8a9a86;
+  background: var(--mossa);
+  color: #c2cfbc;
   padding: 44px 0;
   font-size: 0.85rem;
 }
