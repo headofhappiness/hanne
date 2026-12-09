@@ -44,15 +44,15 @@ body {
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-weight: 500;
-  line-height: 1.15;
-  margin: 0 0 0.5em;
+  font-weight: 700;
+  line-height: 1.04;
+  margin: 0 0 0.45em;
   color: var(--kol);
 }
 
-h1 { font-size: clamp(2.8rem, 7vw, 5rem); letter-spacing: -0.01em; }
-h2 { font-size: clamp(2rem, 4.5vw, 3rem); }
-h3 { font-size: 1.45rem; }
+h1 { font-size: clamp(2.9rem, 5.4vw, 4.6rem); letter-spacing: -0.025em; }
+h2 { font-size: clamp(2.2rem, 4.8vw, 3.3rem); letter-spacing: -0.02em; }
+h3 { font-size: 1.55rem; letter-spacing: -0.015em; line-height: 1.12; }
 
 p { margin: 0 0 1.1em; }
 
@@ -70,12 +70,18 @@ section { padding: 96px 0; }
 
 .overrubrik {
   font-family: var(--sans);
-  font-size: 0.78rem;
-  letter-spacing: 0.22em;
+  font-size: 0.76rem;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
   color: var(--rose);
-  font-weight: 500;
-  margin: 0 0 18px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+/* Pa morka ytor tappar rosen kontrast - dar gar overrubriken i ljus massing. */
+.inte .overrubrik,
+.avslut .overrubrik {
+  color: #e2cfa4;
 }
 
 /* ---------- Toppen ---------- */
@@ -87,10 +93,20 @@ section { padding: 96px 0; }
     radial-gradient(ellipse at 60% 60%, rgba(168,187,163,0.3), transparent 65%),
     linear-gradient(166deg, #f7f3e9 0%, #efeadd 52%, #e4e3d2 100%);
   color: var(--text);
-  padding: 110px 0 96px;
+  padding: 88px 0 96px;
   position: relative;
   overflow: hidden;
 }
+
+.hero-rad {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 56px;
+  align-items: center;
+  position: relative;
+}
+
+.hero-film { position: relative; }
 
 .topp::after {
   content: "";
@@ -154,19 +170,14 @@ section { padding: 96px 0; }
 
 /* ---------- Film ---------- */
 
-.film { background: var(--ljus); padding: 0 0 96px; }
-
-.film .omslutning { position: relative; }
-
 .filmruta {
   position: relative;
   aspect-ratio: 16 / 9;
   background: #0f1712;
-  border-radius: 6px;
+  border-radius: 8px;
   overflow: hidden;
-  margin-top: -70px;
-  box-shadow: 0 30px 70px rgba(0,0,0,0.5);
-  border: 1px solid rgba(196,163,106,0.22);
+  box-shadow: 0 24px 54px rgba(32,45,34,0.3);
+  border: 1px solid rgba(58,81,64,0.18);
 }
 
 .filmruta iframe,
@@ -216,8 +227,9 @@ section { padding: 96px 0; }
 
 .filmplatshallare strong {
   font-family: var(--serif);
-  font-size: 1.6rem;
-  font-weight: 500;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
   display: block;
   margin-bottom: 10px;
   color: #f4f3e8;
@@ -225,10 +237,10 @@ section { padding: 96px 0; }
 
 .filmtext {
   color: var(--text-mjuk);
-  text-align: center;
-  max-width: 56ch;
-  margin: 28px auto 0;
-  font-size: 0.95rem;
+  max-width: 52ch;
+  margin: 18px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
 }
 
 /* ---------- Kort ---------- */
@@ -327,7 +339,8 @@ section { padding: 96px 0; }
 
 .steg .siffra {
   font-family: var(--serif);
-  font-size: 2.2rem;
+  font-size: 2.4rem;
+  font-weight: 700;
   color: var(--rose);
   display: block;
   line-height: 1;
@@ -358,7 +371,7 @@ section { padding: 96px 0; }
 }
 
 .inte-lista li {
-  border-left: 2px solid var(--rose);
+  border-left: 2px solid #d9b87f;
   padding: 6px 0 6px 18px;
   font-size: 0.98rem;
 }
@@ -428,12 +441,26 @@ section { padding: 96px 0; }
 
 /* ---------- Mobil ---------- */
 
+@media (max-width: 980px) {
+  .hero-rad { grid-template-columns: 1fr; gap: 44px; }
+  .filmtext { max-width: none; }
+}
+
 @media (max-width: 760px) {
   body { font-size: 17px; }
   section { padding: 68px 0; }
-  .topp { padding: 76px 0 72px; }
+  .topp { padding: 64px 0 64px; }
   .om-rad { grid-template-columns: 1fr; gap: 32px; }
   .portratt { aspect-ratio: 3 / 2; }
-  .filmruta { margin-top: -46px; }
   .knapp { width: 100%; text-align: center; }
+  .filmplatshallare { padding: 18px; }
+  .filmplatshallare strong { font-size: 1.1rem; margin-bottom: 6px; }
+  .filmplatshallare p { font-size: 0.78rem; line-height: 1.45; }
+  .spelknapp { width: 52px; height: 52px; margin-bottom: 12px; }
+  .spelknapp span {
+    border-left-width: 14px;
+    border-top-width: 9px;
+    border-bottom-width: 9px;
+    margin-left: 4px;
+  }
 }
