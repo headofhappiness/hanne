@@ -1,15 +1,24 @@
-/* Hanne - utkast till hemsida. Egen profil, inte Head of Happiness designsystem. */
+/* Hanne - utkast till hemsida. Egen profil, inte Head of Happiness designsystem.
+   Palett: djup skog och mossa, dampad rose som sensuell accent, massing i stallet for guld. */
 
 :root {
-  --eld: #a8402a;
-  --eld-ljus: #c9633f;
-  --glod: #d9a441;
-  --jord: #3d2b23;
-  --jord-mjuk: #6b5347;
-  --sand: #f6efe6;
-  --sand-mork: #ece0d1;
-  --kol: #241a16;
-  --vit: #fffcf8;
+  --skog: #1d2b21;
+  --skog-djup: #14201a;
+  --mossa: #3a5140;
+  --salvia: #7d9279;
+  --salvia-ljus: #a8bba3;
+
+  --rose: #b06a5e;
+  --rose-ljus: #c98b7c;
+  --massing: #c4a36a;
+
+  --text: #27332a;
+  --text-mjuk: #5c6b5e;
+
+  --ljus: #f1f0e6;
+  --ljus-mork: #e2e3d5;
+  --vit: #fbfbf5;
+  --kol: #121b15;
 
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "Jost", -apple-system, "Segoe UI", sans-serif;
@@ -24,8 +33,8 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--sand);
-  color: var(--jord);
+  background: var(--ljus);
+  color: var(--text);
   font-family: var(--sans);
   font-size: 18px;
   line-height: 1.7;
@@ -47,7 +56,7 @@ h3 { font-size: 1.45rem; }
 
 p { margin: 0 0 1.1em; }
 
-a { color: var(--eld); }
+a { color: var(--rose); }
 
 .omslutning {
   max-width: var(--maxbredd);
@@ -64,7 +73,7 @@ section { padding: 96px 0; }
   font-size: 0.78rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--eld);
+  color: var(--rose);
   font-weight: 500;
   margin: 0 0 18px;
 }
@@ -72,8 +81,10 @@ section { padding: 96px 0; }
 /* ---------- Toppen ---------- */
 
 .topp {
-  background: linear-gradient(170deg, #2e1f19 0%, #4a2a1e 55%, #6d3824 100%);
-  color: var(--sand);
+  background:
+    radial-gradient(ellipse at 18% 88%, rgba(176,106,94,0.38), transparent 58%),
+    linear-gradient(168deg, #14201a 0%, #22321f 48%, #3b4f33 100%);
+  color: var(--ljus);
   padding: 110px 0 96px;
   position: relative;
   overflow: hidden;
@@ -82,23 +93,23 @@ section { padding: 96px 0; }
 .topp::after {
   content: "";
   position: absolute;
-  width: 620px;
-  height: 620px;
-  right: -180px;
-  top: -200px;
-  background: radial-gradient(circle, rgba(217,164,65,0.28), transparent 68%);
+  width: 680px;
+  height: 680px;
+  right: -200px;
+  top: -220px;
+  background: radial-gradient(circle, rgba(196,163,106,0.22), transparent 68%);
   pointer-events: none;
 }
 
-.topp h1 { color: var(--sand); position: relative; }
+.topp h1 { color: #f4f3e8; position: relative; }
 
-.topp .overrubrik { color: var(--glod); }
+.topp .overrubrik { color: var(--massing); }
 
 .ingress {
   font-family: var(--serif);
   font-size: clamp(1.3rem, 2.4vw, 1.75rem);
   line-height: 1.5;
-  color: #f0e2d2;
+  color: #dfe3d4;
   max-width: 34ch;
   position: relative;
 }
@@ -124,17 +135,17 @@ section { padding: 96px 0; }
 
 .knapp:hover { transform: translateY(-2px); }
 
-.knapp-fylld { background: var(--glod); color: var(--kol); }
-.knapp-fylld:hover { background: #e6b556; }
+.knapp-fylld { background: var(--massing); color: var(--kol); }
+.knapp-fylld:hover { background: #d2b57f; }
 
 .knapp-linje {
-  border: 1px solid rgba(246,239,230,0.45);
-  color: var(--sand);
+  border: 1px solid rgba(241,240,230,0.45);
+  color: var(--ljus);
 }
-.knapp-linje:hover { background: rgba(246,239,230,0.12); }
+.knapp-linje:hover { background: rgba(241,240,230,0.12); }
 
-.knapp-mork { background: var(--eld); color: var(--vit); }
-.knapp-mork:hover { background: var(--eld-ljus); }
+.knapp-mork { background: var(--rose); color: var(--vit); }
+.knapp-mork:hover { background: var(--rose-ljus); }
 
 /* ---------- Film ---------- */
 
@@ -145,12 +156,12 @@ section { padding: 96px 0; }
 .filmruta {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: #1a1210;
-  border-radius: 4px;
+  background: #0f1712;
+  border-radius: 6px;
   overflow: hidden;
   margin-top: -70px;
-  box-shadow: 0 30px 70px rgba(0,0,0,0.45);
-  border: 1px solid rgba(217,164,65,0.25);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+  border: 1px solid rgba(196,163,106,0.22);
 }
 
 .filmruta iframe,
@@ -170,18 +181,18 @@ section { padding: 96px 0; }
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #e8d5bf;
+  color: #dbe0d2;
   padding: 32px;
   background:
-    radial-gradient(circle at 50% 45%, rgba(168,64,42,0.42), transparent 62%),
-    linear-gradient(160deg, #2b1d18, #15100e);
+    radial-gradient(circle at 50% 45%, rgba(176,106,94,0.34), transparent 60%),
+    linear-gradient(160deg, #22321f, #101811);
 }
 
 .spelknapp {
   width: 76px;
   height: 76px;
   border-radius: 50%;
-  border: 1.5px solid var(--glod);
+  border: 1.5px solid var(--massing);
   display: grid;
   place-items: center;
   margin-bottom: 22px;
@@ -190,7 +201,7 @@ section { padding: 96px 0; }
 .spelknapp span {
   display: block;
   width: 0; height: 0;
-  border-left: 20px solid var(--glod);
+  border-left: 20px solid var(--massing);
   border-top: 13px solid transparent;
   border-bottom: 13px solid transparent;
   margin-left: 6px;
@@ -204,11 +215,11 @@ section { padding: 96px 0; }
   font-weight: 500;
   display: block;
   margin-bottom: 10px;
-  color: var(--sand);
+  color: #f4f3e8;
 }
 
 .filmtext {
-  color: #c4b2a2;
+  color: #9fae9b;
   text-align: center;
   max-width: 56ch;
   margin: 28px auto 0;
@@ -225,8 +236,8 @@ section { padding: 96px 0; }
 
 .kort {
   background: var(--vit);
-  border: 1px solid var(--sand-mork);
-  border-radius: 4px;
+  border: 1px solid var(--ljus-mork);
+  border-radius: 6px;
   padding: 36px 32px;
 }
 
@@ -238,21 +249,19 @@ section { padding: 96px 0; }
   font-size: 0.74rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--jord-mjuk);
+  color: var(--text-mjuk);
   display: block;
   margin-bottom: 14px;
 }
 
 .kort-eld {
-  background: linear-gradient(160deg, #fdf6ec, #f7e6d2);
-  border-color: #e9cfb2;
+  background: linear-gradient(158deg, #f7f0e9, #eadcd4);
+  border-color: #ddc8bd;
 }
 
 /* ---------- Om ---------- */
 
-.om {
-  background: var(--vit);
-}
+.om { background: var(--vit); }
 
 .om-rad {
   display: grid;
@@ -263,12 +272,12 @@ section { padding: 96px 0; }
 
 .portratt {
   aspect-ratio: 4 / 5;
-  background: linear-gradient(160deg, #e9d7c2, #cfa987);
-  border-radius: 4px;
+  background: linear-gradient(158deg, #cfd8c6 0%, #a8bba3 45%, #c2968b 100%);
+  border-radius: 6px;
   display: grid;
   place-items: center;
   text-align: center;
-  color: #6b4a33;
+  color: #3c4b3c;
   font-size: 0.85rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -285,8 +294,8 @@ section { padding: 96px 0; }
 }
 
 .ord li {
-  border: 1px solid var(--sand-mork);
-  background: var(--sand);
+  border: 1px solid var(--ljus-mork);
+  background: var(--ljus);
   border-radius: 999px;
   padding: 7px 18px;
   font-size: 0.88rem;
@@ -295,7 +304,7 @@ section { padding: 96px 0; }
 
 /* ---------- Rytm ---------- */
 
-.rytm { background: var(--sand-mork); }
+.rytm { background: var(--ljus-mork); }
 
 .rytm-rad {
   display: grid;
@@ -306,15 +315,15 @@ section { padding: 96px 0; }
 
 .steg {
   background: var(--vit);
-  border-radius: 4px;
+  border-radius: 6px;
   padding: 28px 24px;
-  border-top: 3px solid var(--eld);
+  border-top: 3px solid var(--mossa);
 }
 
 .steg .siffra {
   font-family: var(--serif);
   font-size: 2.2rem;
-  color: var(--eld);
+  color: var(--rose);
   display: block;
   line-height: 1;
   margin-bottom: 12px;
@@ -326,11 +335,13 @@ section { padding: 96px 0; }
 /* ---------- Inte ---------- */
 
 .inte {
-  background: var(--kol);
-  color: #e3d4c3;
+  background:
+    radial-gradient(ellipse at 85% 15%, rgba(176,106,94,0.2), transparent 55%),
+    var(--skog-djup);
+  color: #cdd6c6;
 }
 
-.inte h2 { color: var(--sand); }
+.inte h2 { color: #f4f3e8; }
 
 .inte-lista {
   list-style: none;
@@ -342,7 +353,7 @@ section { padding: 96px 0; }
 }
 
 .inte-lista li {
-  border-left: 2px solid var(--eld-ljus);
+  border-left: 2px solid var(--rose);
   padding: 6px 0 6px 18px;
   font-size: 0.98rem;
 }
@@ -358,15 +369,15 @@ section { padding: 96px 0; }
 
 .datum {
   background: var(--vit);
-  border: 1px solid var(--sand-mork);
-  border-radius: 4px;
+  border: 1px solid var(--ljus-mork);
+  border-radius: 6px;
   padding: 30px 28px;
 }
 
 .datum .manad {
   font-family: var(--serif);
   font-size: 2rem;
-  color: var(--eld);
+  color: var(--mossa);
   display: block;
   line-height: 1.1;
   margin-bottom: 8px;
@@ -377,14 +388,16 @@ section { padding: 96px 0; }
 /* ---------- Avslut ---------- */
 
 .avslut {
-  background: linear-gradient(170deg, #6d3824, #2e1f19);
-  color: var(--sand);
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(176,106,94,0.42), transparent 62%),
+    linear-gradient(170deg, #3b4f33, #14201a);
+  color: var(--ljus);
   text-align: center;
 }
 
-.avslut h2 { color: var(--sand); }
+.avslut h2 { color: #f4f3e8; }
 
-.avslut p { color: #e8d8c6; max-width: 46ch; margin-left: auto; margin-right: auto; }
+.avslut p { color: #dfe3d4; max-width: 46ch; margin-left: auto; margin-right: auto; }
 
 .avslut .knappar { justify-content: center; }
 
@@ -392,7 +405,7 @@ section { padding: 96px 0; }
 
 .foten {
   background: var(--kol);
-  color: #9d8a7b;
+  color: #8a9a86;
   padding: 44px 0;
   font-size: 0.85rem;
 }
@@ -400,7 +413,7 @@ section { padding: 96px 0; }
 .foten p { margin: 0 0 6px; }
 
 .utkastnotis {
-  background: var(--glod);
+  background: var(--salvia-ljus);
   color: var(--kol);
   text-align: center;
   padding: 11px 24px;
